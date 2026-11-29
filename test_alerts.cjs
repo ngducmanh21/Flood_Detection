@@ -1,0 +1,14 @@
+const assert=require('node:assert/strict');const A=require('./dist/alerts.js');
+const t=[16.05,16.10,16.15];
+assert.equal(A.classify(16.049999,t),0);
+assert.equal(A.classify(16.05,t),1);
+assert.equal(A.classify(16.10,t),2);
+assert.equal(A.classify(16.15,t),3);
+assert.equal(A.classify(17,t),3);
+assert.deepEqual(A.summarize([16,16.11,16.16],t),{levels:[0,2,3],highest:3,first:1});
+assert.deepEqual(A.summarize([16,16.01,16.02],t),{levels:[0,0,0],highest:0,first:-1});
+assert.deepEqual(A.summarize([16.2,16.1,16],t),{levels:[3,2,0],highest:3,first:0});
+for(const bad of [[16,16,17],[17,16,18],[NaN,16,17],[16,17,Infinity],[16,17]])assert.equal(A.validThresholds(bad),false);
+assert.throws(()=>A.classify(NaN,t));assert.throws(()=>A.summarize([16,17],t));
+assert.equal(A.classify(-1,[-3,-2,-1]),3);
+console.log('PASS: threshold equality, all levels, first sampled exceedance, peak, invalid values and gauge references.');
