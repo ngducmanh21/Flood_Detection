@@ -1,0 +1,16 @@
+[
+  {
+    "device": "cpu",
+    "wall_seconds": 2.4951529502868652,
+    "training_seconds": 1.990483283996582,
+    "epochs": 3,
+    "purpose": "runtime only; no metric-based choice"
+  },
+  {
+    "device": "cuda",
+    "wall_seconds": 8.863200902938843,
+    "training_seconds": 8.712894439697266,
+    "epochs": 3,
+    "purpose": "runtime only; no metric-based choice"
+  }
+]

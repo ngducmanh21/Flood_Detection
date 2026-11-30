@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "exported_prediction_values": 146880,
+  "models": 16,
+  "origins": 360,
+  "browser_checks": "Five model choices, 24-hour outage and horizon, invalid threshold message, 16 result rows, no console errors.",
+  "correction_disabled_seeds": [
+    42,
+    43,
+    44
+  ]
+}

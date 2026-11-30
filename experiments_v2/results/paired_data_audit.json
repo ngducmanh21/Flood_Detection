@@ -1,0 +1,14 @@
+{
+  "development": {
+    "origins": 2840,
+    "source_image_matches": 79520,
+    "observed_targets_checked": 8520
+  },
+  "locked_test": {
+    "origins": 360,
+    "source_image_matches": 10080,
+    "observed_targets_checked": 1080
+  },
+  "status": "pass",
+  "scope": "Structural source alignment only; no test value distribution or forecast score inspected."
+}

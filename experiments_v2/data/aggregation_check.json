@@ -1,0 +1,6 @@
+{
+  "n_halfhour_images": 12,
+  "max_abs_difference_mm": 7.62939453125e-06,
+  "expected_max_mm": 38.785003662109375,
+  "method": "Mosaic mean of 12 half-hour precipitation rates, multiplied by 6 hours"
+}

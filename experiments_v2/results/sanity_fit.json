@@ -1,0 +1,18 @@
+[
+  {
+    "model": "gauge_tcn",
+    "samples": 16,
+    "initial_mse_normalized": 1.184583067893982,
+    "final_mse_normalized": 0.005463175941258669,
+    "ratio": 0.004611897712645352,
+    "diagnostic_only": true
+  },
+  {
+    "model": "proposed",
+    "samples": 16,
+    "initial_mse_normalized": 1.184583067893982,
+    "final_mse_normalized": 0.0060208640061318874,
+    "ratio": 0.005082686195098261,
+    "diagnostic_only": true
+  }
+]

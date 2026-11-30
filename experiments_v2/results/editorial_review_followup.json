@@ -1,0 +1,31 @@
+{
+  "edits": [
+    [
+      " Whether that extra spatial detail improves a forecast is an empirical question.",
+      ""
+    ],
+    [
+      "They used eight severe floods between 2007 and 2019 and compared water-level inputs with combinations that also included rainfall.",
+      "The evaluation covered eight flood events in the basin during 2007--2019, comparing water-level-only inputs with inputs that also included rainfall."
+    ],
+    [
+      "The main result is that the added model complexity did not improve on a gauge-only reference. Ridge led the overall comparison, while the staged model retained its gauge forecast after validation rejected the image correction. Correct input handling and reproducible training are necessary for this comparison, but they are not evidence that attention adds predictive value.",
+      "The correction-stage results explain why the staged model did not improve on its gauge base. In all three final runs, validation selected no trained rainfall correction (Table~3). Changing the rainfall inputs then changed its predictions by 0.000 cm (Table~4). Together, these results show that the staged forecasts came from the gauge branch; the additional image branch supplied no improvement."
+    ],
+    [
+      " The staged model provides an even clearer case: its disabled correction leaves its output identical to gauge-only TCN.",
+      ""
+    ],
+    [
+      "We built and evaluated a compact rainfall-and-gauge forecasting model at Kon Tum. The experiment pairs observed targets with catchment-masked rainfall, uses chronological validation and verifies predictions from saved checkpoints. On the later test season, gauge-only ridge performed best. The proposed staged attention model reverted to its gauge base, so the experiment does not support the intended image-based improvement. At this station, a strong gauge-only comparison proved more informative than the complexity of the proposed fusion design.",
+      "We evaluated a compact CNN--TCN forecasting design at Kon Tum using observed water levels, catchment-masked rainfall and chronological validation. The comparison with simple forecasts and architectural variants did not establish an advantage for the proposed attention mechanism. Saved inputs, checkpoints and predictions make the comparison reproducible."
+    ],
+    [
+      "The staged model's complete-input MAE was 16.31 cm, compared with the best result of 15.39 cm. These results, including the rejected rainfall corrections and the weaker comparisons, are retained with the data protocol and checkpoints.",
+      "For possible warning applications, the high-water results deserve particular attention. Ridge had the lowest overall MAE, yet persistence was more accurate on the high-water subset at both +12 and +24 hours. An overall average therefore does not fully describe performance when river levels are high. Evaluation on additional high-water events is needed before these forecasts can support a warning system."
+    ]
+  ],
+  "tables_figures_equations_cover_references": "unchanged",
+  "citation_keys_and_counts": "unchanged",
+  "high_water_statement": "Existing Section 6.2: persistence MAE is lower than ridge at +12 and +24 hours; no new experiment or external plagiarism test."
+}

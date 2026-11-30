@@ -1,0 +1,89 @@
+{
+  "service": "https://gis.earthdata.nasa.gov/portal/rest/services/GESDISC/GPM_3IMERGHHE/ImageServer",
+  "records": [
+    {
+      "objectid": 468001,
+      "stdtime": 1726012800000,
+      "name": "2024-255-z48.mrf_0",
+      "path": "raw/aggregation_validation/20240911T0000Z.tif",
+      "sha256": "bdce21e31f28d9231d7c12d55f37ded70671d6cd428779e1b8bdfc1bcc45f336"
+    },
+    {
+      "objectid": 468002,
+      "stdtime": 1726014600000,
+      "name": "2024-255-z48.mrf_1",
+      "path": "raw/aggregation_validation/20240911T0030Z.tif",
+      "sha256": "20598ba955a11c34a29754092f938e968400fd789f5520aadd1a0ec9b2832da8"
+    },
+    {
+      "objectid": 468003,
+      "stdtime": 1726016400000,
+      "name": "2024-255-z48.mrf_2",
+      "path": "raw/aggregation_validation/20240911T0100Z.tif",
+      "sha256": "cc52fc8cd076e57c96e1563f55831315872766e796e35132bb2e583f64b45419"
+    },
+    {
+      "objectid": 468004,
+      "stdtime": 1726018200000,
+      "name": "2024-255-z48.mrf_3",
+      "path": "raw/aggregation_validation/20240911T0130Z.tif",
+      "sha256": "b6f9b089299c1044384e0f248d8ddeb001bfee3126bb06490788778cfd61bf39"
+    },
+    {
+      "objectid": 468005,
+      "stdtime": 1726020000000,
+      "name": "2024-255-z48.mrf_4",
+      "path": "raw/aggregation_validation/20240911T0200Z.tif",
+      "sha256": "e6ecccde6f2b14692732a6b7627b6459d60e2c9c974fa795c9c3070b85bfb376"
+    },
+    {
+      "objectid": 468006,
+      "stdtime": 1726021800000,
+      "name": "2024-255-z48.mrf_5",
+      "path": "raw/aggregation_validation/20240911T0230Z.tif",
+      "sha256": "4c92aeee596e4df2d86852c73dbf4dac21da72e755c67645d5cf897724454270"
+    },
+    {
+      "objectid": 468007,
+      "stdtime": 1726023600000,
+      "name": "2024-255-z48.mrf_6",
+      "path": "raw/aggregation_validation/20240911T0300Z.tif",
+      "sha256": "df70e73541bed4ad38aea9e6499a8bcf874786ebcd63c7e6e5d3155ec59fd19e"
+    },
+    {
+      "objectid": 468008,
+      "stdtime": 1726025400000,
+      "name": "2024-255-z48.mrf_7",
+      "path": "raw/aggregation_validation/20240911T0330Z.tif",
+      "sha256": "33f839691ed5978100e237538c232c1e2c6df1225d014f4cd4659cd7430196fc"
+    },
+    {
+      "objectid": 468009,
+      "stdtime": 1726027200000,
+      "name": "2024-255-z48.mrf_8",
+      "path": "raw/aggregation_validation/20240911T0400Z.tif",
+      "sha256": "1ec44f824817a5e65e830d7d20ffed467e724bf305d64b58cb75848206b52326"
+    },
+    {
+      "objectid": 468010,
+      "stdtime": 1726029000000,
+      "name": "2024-255-z48.mrf_9",
+      "path": "raw/aggregation_validation/20240911T0430Z.tif",
+      "sha256": "b3e3d8fc8349294d03ac47e1809eb72549669decb9337f805b2297275bf9bc60"
+    },
+    {
+      "objectid": 468011,
+      "stdtime": 1726030800000,
+      "name": "2024-255-z48.mrf_10",
+      "path": "raw/aggregation_validation/20240911T0500Z.tif",
+      "sha256": "25e6caaee8fd45580d2fe534d31de06bd2f07268749967b63e04352585d30f74"
+    },
+    {
+      "objectid": 468012,
+      "stdtime": 1726032600000,
+      "name": "2024-255-z48.mrf_11",
+      "path": "raw/aggregation_validation/20240911T0530Z.tif",
+      "sha256": "103633750c0bcf7a8946f35497d08a65999fd4bd095a4c9718616429398ef77c"
+    }
+  ]
+}

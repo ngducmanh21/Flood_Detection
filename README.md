@@ -61,7 +61,7 @@ verify_data.py        Prediction and metric consistency checks
 test_alerts.cjs       Alert logic tests
 ```
 
-Serve `dist/` with any static web server. All application assets are included. Training code, checkpoints, raw downloads and private narration recordings are outside this demo repository.
+Serve `dist/` with any static web server. All application assets are included. Training code, prepared datasets, checkpoints and results are included in `experiments_v2/`. Large raw satellite downloads and private narration recordings are not included.
 
 ## Data sources
 
@@ -70,3 +70,15 @@ Serve `dist/` with any static web server. All application assets are included. T
 - [HydroBASINS](https://www.hydrosheds.org/products/hydrobasins)
 
 Data provenance, preprocessing, evaluation details and limitations are documented in `dist/assets/report.pdf`.
+
+## Training code and experimental results
+
+See [experiments_v2/README.md](experiments_v2/README.md) for reproduction and verification instructions. Main files:
+
+- `models.py`, `training.py`: neural architectures and training loop.
+- `models_staged.py`, `training_staged.py`, `run_staged.py`: staged multimodal candidate.
+- `classical.py`: classical baseline fitting and validation.
+- `data/`: prepared inputs and observed targets.
+- `checkpoints/`: trained models, including retained raw correction candidates.
+- `results/`: per-run metrics, predictions, selection locks and verification reports.
+- `verify_test.py`: independent label, metric and checkpoint verification.

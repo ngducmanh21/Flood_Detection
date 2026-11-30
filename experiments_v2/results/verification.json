@@ -1,0 +1,9 @@
+{
+  "status": "pass",
+  "source_label_checks": 1080,
+  "recomputed_metric_rows": 408,
+  "predictions_checked": 146880,
+  "neural_checkpoints_reloaded": 27,
+  "maximum_checkpoint_difference_m": 0,
+  "scope": "Internal correctness and traceability; not a guarantee of physical sensor accuracy or operational warning performance."
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "kind": "telemetry",
+    "year": 2025,
+    "path": "raw/telemetry_2025.json",
+    "count": 11531,
+    "sha256": "2bb4bd5d91115eb70dc90c4465de77ab1ac16196cedde2cbdf04cdea1a4cd1dc",
+    "url": "https://timeseries.api.mrcmekong.org/api/v1/ts/data/timeSeriesCorrectedData/789c98d7d59448138e1768a2b8ff7775?sd=2025-01-01T00%3A00%3A00Z&ed=2026-01-01T00%3A00%3A00Z"
+  },
+  {
+    "kind": "manual",
+    "year": 2023,
+    "path": "raw/manual_2023.json",
+    "count": 2473,
+    "sha256": "1f0d5f2e775e73e983de49073eef1677bac2fb27f68a39fb7498fc59f25daeac",
+    "url": "https://timeseries.api.mrcmekong.org/api/v1/ts/data/timeSeriesCorrectedData/0b08d3d945e74aadae5a21c9b91ba4f9?sd=2023-01-01T00%3A00%3A00Z&ed=2024-01-01T00%3A00%3A00Z"
+  },
+  {
+    "kind": "telemetry",
+    "year": 2023,
+    "path": "raw/telemetry_2023.json",
+    "count": 28089,
+    "sha256": "e3e3bb83d42a552b7131d0fd8e5af9494c8a98f2cf6df2b014f99e6e781af884",
+    "url": "https://timeseries.api.mrcmekong.org/api/v1/ts/data/timeSeriesCorrectedData/789c98d7d59448138e1768a2b8ff7775?sd=2023-01-01T00%3A00%3A00Z&ed=2024-01-01T00%3A00%3A00Z"
+  },
+  {
+    "kind": "manual",
+    "year": 2024,
+    "path": "raw/manual_2024.json",
+    "count": 1861,
+    "sha256": "e7620fad6e34abdea03fc3ed46d7de53beba7f37207a06df3ebd30beea0a1ecc",
+    "url": "https://timeseries.api.mrcmekong.org/api/v1/ts/data/timeSeriesCorrectedData/0b08d3d945e74aadae5a21c9b91ba4f9?sd=2024-01-01T00%3A00%3A00Z&ed=2025-01-01T00%3A00%3A00Z"
+  },
+  {
+    "kind": "manual",
+    "year": 2025,
+    "path": "raw/manual_2025.json",
+    "count": 1684,
+    "sha256": "dfb85a8f90af2cb385bafeb07efeda78379f778834c4954f2ed90228dc2ddf9f",
+    "url": "https://timeseries.api.mrcmekong.org/api/v1/ts/data/timeSeriesCorrectedData/0b08d3d945e74aadae5a21c9b91ba4f9?sd=2025-01-01T00%3A00%3A00Z&ed=2026-01-01T00%3A00%3A00Z"
+  },
+  {
+    "kind": "rain",
+    "year": 2024,
+    "path": "raw/rain_2024.json",
+    "count": 29538,
+    "sha256": "4a82c3f804d1375fdd75f4bc98afb1cd3a0ec83ca13c36bed6b361ed163fc849",
+    "url": "https://timeseries.api.mrcmekong.org/api/v1/ts/data/timeSeriesCorrectedData/eae2e591277f415cbd5cb336cc351543?sd=2024-01-01T00%3A00%3A00Z&ed=2025-01-01T00%3A00%3A00Z"
+  },
+  {
+    "kind": "rain",
+    "year": 2023,
+    "path": "raw/rain_2023.json",
+    "count": 33851,
+    "sha256": "08231dbb0a6d1c637487a1490daedf1d9089a16f9bb805aef421a0b4d2c5ca8b",
+    "url": "https://timeseries.api.mrcmekong.org/api/v1/ts/data/timeSeriesCorrectedData/eae2e591277f415cbd5cb336cc351543?sd=2023-01-01T00%3A00%3A00Z&ed=2024-01-01T00%3A00%3A00Z"
+  },
+  {
+    "kind": "telemetry",
+    "year": 2024,
+    "path": "raw/telemetry_2024.json",
+    "count": 30499,
+    "sha256": "5de01cc09d0da103a9d90115f5271a8e555456f24b93b6729b2e8739ac1a7a15",
+    "url": "https://timeseries.api.mrcmekong.org/api/v1/ts/data/timeSeriesCorrectedData/789c98d7d59448138e1768a2b8ff7775?sd=2024-01-01T00%3A00%3A00Z&ed=2025-01-01T00%3A00%3A00Z"
+  },
+  {
+    "kind": "rain",
+    "year": 2025,
+    "path": "raw/rain_2025.json",
+    "count": 25535,
+    "sha256": "60aa46078d742eaadddbdce51a9a8f7e5ecab4a4b6763f14fb4b148e3ae9250c",
+    "url": "https://timeseries.api.mrcmekong.org/api/v1/ts/data/timeSeriesCorrectedData/eae2e591277f415cbd5cb336cc351543?sd=2025-01-01T00%3A00%3A00Z&ed=2026-01-01T00%3A00%3A00Z"
+  }
+]

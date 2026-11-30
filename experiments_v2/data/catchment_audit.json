@@ -1,0 +1,23 @@
+{
+  "source": "HydroBASINS Asia level12 v1c",
+  "url": "https://data.hydrosheds.org/file/hydrobasins/standard/hybas_as_lev12_v1c.zip",
+  "sha256": "05e98a001fc526cd5fcdbbc8144fe0aa3ce6712c35624f72e4728b219193fdb9",
+  "station_lon_lat": [
+    108.0342331,
+    14.34708023
+  ],
+  "station_basin_id": 4121119300,
+  "upstream_subbasins": 25,
+  "sum_SUB_AREA_km2": 3068.5,
+  "station_UP_AREA_km2": 3068.6,
+  "geodesic_area_km2": 3057.4050241053465,
+  "crop_coverage_fraction": 1.0,
+  "bounds": [
+    107.93750000000004,
+    13.883333333333367,
+    108.39647606743709,
+    14.975000000000026
+  ],
+  "nonzero_grid_cells": 43,
+  "limitation": "Upstream union to the outlet of the subbasin containing the inventory station point; not DEM delineation snapped to the exact gauge outlet."
+}

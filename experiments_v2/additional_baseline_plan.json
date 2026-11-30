@@ -1,0 +1,7 @@
+{
+  "created_at_utc": "2026-11-28T20:08:58.267133+00:00",
+  "baseline": "seasonal_persistence_24h",
+  "rule": "For horizon h in {6,12,24}, copy the causally available input level at t+h-24h after the same input outage transformation. No fitting or hyperparameter search.",
+  "reason": "Development source audit showed within-day variability; include a fixed previous-day baseline before test scoring.",
+  "does_not_change": "Existing model architecture, optimizer, selection grid or completed tuning fits."
+}

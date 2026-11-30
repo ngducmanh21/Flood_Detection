@@ -1,0 +1,24 @@
+{
+  "registered_before_test_scoring": true,
+  "reason": "Joint attention training selected an untrained checkpoint on final validation for some configurations. Test remains unopened. Evaluate a staged gauge-first design rather than suppressing early checkpoints.",
+  "name": "staged_attention",
+  "stage_one": "Gauge-only TCN, same data and normalization, best validation checkpoint; learning rate 0.001 already selected by the original two-fold search.",
+  "stage_two": "Freeze the gauge encoder and gauge head. Keep them in evaluation mode. Train horizon- and availability-conditioned rainfall attention and gate to predict a correction to the learned gauge forecast. No fixed last-observation persistence skip.",
+  "correction_initialization": "Output weights Normal(0,0.001), zero bias; nonzero gradient path. Epoch zero remains eligible.",
+  "learning_rates": [
+    0.001,
+    0.0003,
+    0.0001
+  ],
+  "selection": "Same two chronological folds, mean validation MSE across three horizons and four outages; no test scoring before final selection.",
+  "final_seeds": [
+    42,
+    43,
+    44
+  ],
+  "epochs_max_each_stage": 120,
+  "patience": 20,
+  "fair_comparison": "Report the original jointly trained attention, gauge-only base and staged variant together. Staged training uses extra fitting work; count total and trainable parameters and both training stages.",
+  "claim_rule": "If the correction adds no benefit or ignores rainfall, report that outcome. A trained base does not prove image contribution.",
+  "registered_at_utc": "2026-11-28T20:25:50.956184+00:00"
+}

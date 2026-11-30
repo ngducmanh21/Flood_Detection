@@ -1,0 +1,14 @@
+{
+  "status": "pre-registered before acquiring new evaluation observations",
+  "objective": "Correct, reproducible multimodal water-level forecasting; no requirement that the proposed model wins",
+  "station": "Kontum VN_440201",
+  "development": "2023-01-01 through 2024-09-30; old September 2024 test is retired and considered development-only",
+  "validation": "2024-10-01 through 2024-12-31; rolling chronological validation within development also permitted",
+  "locked_test": "2025-07-01 through 2025-09-29, subject to documented provider availability",
+  "rule": "Do not inspect locked test values or errors until source integrity checks and model selection are complete; missing coverage may reduce test support, never choose dates by performance",
+  "horizons_hours": [6,12,24],
+  "required_baselines": ["training-target mean", "persistence", "recent-history mean", "ridge", "gauge neural", "simple multimodal fusion"],
+  "metrics": ["MAE", "RMSE", "NSE", "skill relative to persistence", "skill relative to train mean"],
+  "selection": "validation only; report epoch zero, comparable train/validation metrics, and every selected checkpoint",
+  "claims": "No operational warning claim; official gauge datum and warning thresholds remain unresolved"
+}

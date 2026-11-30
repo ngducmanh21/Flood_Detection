@@ -1,0 +1,59 @@
+{
+  "selected_at_utc": "2026-11-28T20:20:12Z",
+  "selection": "two chronological validation folds only",
+  "choices": {
+    "gauge_tcn": {
+      "learning_rate": 0.001,
+      "mean_fold_validation_MSE_m2": 0.0562035134062171
+    },
+    "regional_tcn": {
+      "learning_rate": 0.001,
+      "mean_fold_validation_MSE_m2": 0.05329470383003354
+    },
+    "cnn_tcn_concat": {
+      "learning_rate": 0.001,
+      "mean_fold_validation_MSE_m2": 0.05571549152955413
+    },
+    "plain_attention": {
+      "learning_rate": 0.001,
+      "mean_fold_validation_MSE_m2": 0.05681584868580103
+    },
+    "horizon_attention": {
+      "learning_rate": 0.0001,
+      "mean_fold_validation_MSE_m2": 0.0581357735209167
+    },
+    "no_gate": {
+      "learning_rate": 0.001,
+      "mean_fold_validation_MSE_m2": 0.05700128711760044
+    },
+    "proposed": {
+      "learning_rate": 0.001,
+      "mean_fold_validation_MSE_m2": 0.05741147557273507
+    },
+    "ridge_gauge": {
+      "setting": 100,
+      "mean_fold_validation_MSE_m2": 0.05131856258958578
+    },
+    "ridge_rain": {
+      "setting": 100,
+      "mean_fold_validation_MSE_m2": 0.057986860163509846
+    },
+    "xgboost": {
+      "setting": 2,
+      "mean_fold_validation_MSE_m2": 0.05406579514965415
+    },
+    "recent_mean": {
+      "setting": 28,
+      "mean_fold_validation_MSE_m2": 0.061960929073393345
+    }
+  },
+  "plan_sha256": "7e93526ef1c319305e1b2d2fe965012255010a3070c8a6c4e95ea5b516d07e78",
+  "development_data_sha256": "082ef1387ad29a76a81719a1f11462341665da409a7eb9724f182f43af37e179",
+  "mask_sha256": "85588fe73c77192963e8742f309faa066fc9597191581599a81ed472a676e1ae",
+  "source_hashes": {
+    "models.py": "96c972a6f5b1dd23ffd77618af99cec05d4ed1a8c18748f1fbe5e741bbf62d15",
+    "training.py": "545e97e31156b01a380e837ada54c016d95bbf4adae6254dfec628ce16ee2a9e",
+    "classical.py": "6e4e8dcceb0afd9c0dc8dc94a9b13ed31f7f6d2db140d01da2938005bc5a2e20"
+  },
+  "test_evaluated": false
+}

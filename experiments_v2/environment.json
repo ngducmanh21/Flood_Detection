@@ -1,0 +1,18 @@
+{
+  "python": "3.12.14",
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1",
+    "torch": "2.6.0+cu124",
+    "Pillow": "13.0.0",
+    "matplotlib": "3.11.2",
+    "geopandas": "1.2.0",
+    "shapely": "2.2.0",
+    "pyproj": "3.8.0",
+    "joblib": "1.6.0"
+  },
+  "platform": "Linux-7.2.11-arch1-1-x86_64-with-glibc2.44"
+}

@@ -1,0 +1,83 @@
+[
+  {
+    "comparison": "staged_attention minus ridge_gauge",
+    "mean_MAE_difference_cm": 0.9271379164707514,
+    "lower_95_cm": 0.06923250430895962,
+    "upper_95_cm": 1.883928067890214,
+    "block_origins": 28,
+    "resamples": 2000,
+    "interpretation": "Exploratory paired temporal-block interval over per-origin seed-averaged errors; not an ensemble or independent-event confidence guarantee."
+  },
+  {
+    "comparison": "staged_attention minus train_mean",
+    "mean_MAE_difference_cm": -6.951161549415118,
+    "lower_95_cm": -10.895121996049527,
+    "upper_95_cm": -3.16219198335836,
+    "block_origins": 28,
+    "resamples": 2000,
+    "interpretation": "Exploratory paired temporal-block interval over per-origin seed-averaged errors; not an ensemble or independent-event confidence guarantee."
+  },
+  {
+    "comparison": "staged_attention minus persistence",
+    "mean_MAE_difference_cm": -0.35641375883125964,
+    "lower_95_cm": -1.981804855811743,
+    "upper_95_cm": 1.2014584710568552,
+    "block_origins": 28,
+    "resamples": 2000,
+    "interpretation": "Exploratory paired temporal-block interval over per-origin seed-averaged errors; not an ensemble or independent-event confidence guarantee."
+  },
+  {
+    "comparison": "staged_attention minus gauge_tcn",
+    "mean_MAE_difference_cm": 0.0,
+    "lower_95_cm": 0.0,
+    "upper_95_cm": 0.0,
+    "block_origins": 28,
+    "resamples": 2000,
+    "interpretation": "Exploratory paired temporal-block interval over per-origin seed-averaged errors; not an ensemble or independent-event confidence guarantee."
+  },
+  {
+    "comparison": "staged_attention minus regional_tcn",
+    "mean_MAE_difference_cm": -0.32828227973278656,
+    "lower_95_cm": -1.0745700090019792,
+    "upper_95_cm": 0.4908099564505209,
+    "block_origins": 28,
+    "resamples": 2000,
+    "interpretation": "Exploratory paired temporal-block interval over per-origin seed-averaged errors; not an ensemble or independent-event confidence guarantee."
+  },
+  {
+    "comparison": "staged_attention minus cnn_tcn_concat",
+    "mean_MAE_difference_cm": -0.6595354904363185,
+    "lower_95_cm": -1.3938883999247613,
+    "upper_95_cm": 0.09846153892116764,
+    "block_origins": 28,
+    "resamples": 2000,
+    "interpretation": "Exploratory paired temporal-block interval over per-origin seed-averaged errors; not an ensemble or independent-event confidence guarantee."
+  },
+  {
+    "comparison": "staged_attention minus no_gate",
+    "mean_MAE_difference_cm": -0.40183870880692096,
+    "lower_95_cm": -1.0639857988298678,
+    "upper_95_cm": 0.24054264360003985,
+    "block_origins": 28,
+    "resamples": 2000,
+    "interpretation": "Exploratory paired temporal-block interval over per-origin seed-averaged errors; not an ensemble or independent-event confidence guarantee."
+  },
+  {
+    "comparison": "staged_attention minus proposed",
+    "mean_MAE_difference_cm": -2.7731961968504355,
+    "lower_95_cm": -4.580530695709181,
+    "upper_95_cm": -1.1010474776044308,
+    "block_origins": 28,
+    "resamples": 2000,
+    "interpretation": "Exploratory paired temporal-block interval over per-origin seed-averaged errors; not an ensemble or independent-event confidence guarantee."
+  },
+  {
+    "comparison": "staged_attention minus staged_no_rain",
+    "mean_MAE_difference_cm": 0.0,
+    "lower_95_cm": 0.0,
+    "upper_95_cm": 0.0,
+    "block_origins": 28,
+    "resamples": 2000,
+    "interpretation": "Exploratory paired temporal-block interval over per-origin seed-averaged errors; not an ensemble or independent-event confidence guarantee."
+  }
+]

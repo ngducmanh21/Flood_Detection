@@ -1,0 +1,212 @@
+{
+  "kind": "staged_no_rain",
+  "seed": 42,
+  "device": "cpu",
+  "lr": 0.0001,
+  "best_epoch": 0,
+  "epochs_ran": 20,
+  "validation_selection_MSE_m2": 0.07123460061848164,
+  "validation_clean": {
+    "MAE_cm": [
+      20.818368911743164,
+      19.217863082885742,
+      20.567176818847656
+    ],
+    "RMSE_cm": [
+      26.27429962158203,
+      24.57646942138672,
+      26.16622543334961
+    ],
+    "NSE": [
+      0.05136692523956299,
+      0.16927993297576904,
+      0.055772602558135986
+    ]
+  },
+  "history": [
+    {
+      "epoch": 0,
+      "val_MSE_m2": 0.07123460061848164,
+      "val_MAE_cm": 21.015788555145264
+    },
+    {
+      "epoch": 1,
+      "next_learning_rate": 0.0001,
+      "train_MSE_m2": 0.07562599703669548,
+      "train_MAE_cm": 21.659180164337158,
+      "val_MSE_m2": 0.07142503932118416,
+      "val_MAE_cm": 21.047571182250977
+    },
+    {
+      "epoch": 2,
+      "next_learning_rate": 0.0001,
+      "train_MSE_m2": 0.07562164403498173,
+      "train_MAE_cm": 21.662878036499023,
+      "val_MSE_m2": 0.07151934690773487,
+      "val_MAE_cm": 21.063112258911133
+    },
+    {
+      "epoch": 3,
+      "next_learning_rate": 0.0001,
+      "train_MSE_m2": 0.07561804354190826,
+      "train_MAE_cm": 21.66655397415161,
+      "val_MSE_m2": 0.07165233045816422,
+      "val_MAE_cm": 21.084874629974365
+    },
+    {
+      "epoch": 4,
+      "next_learning_rate": 0.0001,
+      "train_MSE_m2": 0.07561631873250008,
+      "train_MAE_cm": 21.6690092086792,
+      "val_MSE_m2": 0.07181121222674847,
+      "val_MAE_cm": 21.11069393157959
+    },
+    {
+      "epoch": 5,
+      "next_learning_rate": 0.0001,
+      "train_MSE_m2": 0.07561361230909824,
+      "train_MAE_cm": 21.672019481658936,
+      "val_MSE_m2": 0.0719540435820818,
+      "val_MAE_cm": 21.134058475494385
+    },
+    {
+      "epoch": 6,
+      "next_learning_rate": 0.0001,
+      "train_MSE_m2": 0.07560957409441471,
+      "train_MAE_cm": 21.676899433135986,
+      "val_MSE_m2": 0.07218021340668201,
+      "val_MAE_cm": 21.171016693115234
+    },
+    {
+      "epoch": 7,
+      "next_learning_rate": 5e-05,
+      "train_MSE_m2": 0.07561109960079193,
+      "train_MAE_cm": 21.67971134185791,
+      "val_MSE_m2": 0.0722878947854042,
+      "val_MAE_cm": 21.18862009048462
+    },
+    {
+      "epoch": 8,
+      "next_learning_rate": 5e-05,
+      "train_MSE_m2": 0.07561139017343521,
+      "train_MAE_cm": 21.682281970977783,
+      "val_MSE_m2": 0.07237296737730503,
+      "val_MAE_cm": 21.20244312286377
+    },
+    {
+      "epoch": 9,
+      "next_learning_rate": 5e-05,
+      "train_MSE_m2": 0.07561113685369492,
+      "train_MAE_cm": 21.682870864868164,
+      "val_MSE_m2": 0.07240540534257889,
+      "val_MAE_cm": 21.207786560058594
+    },
+    {
+      "epoch": 10,
+      "next_learning_rate": 5e-05,
+      "train_MSE_m2": 0.07561075128614902,
+      "train_MAE_cm": 21.684504985809326,
+      "val_MSE_m2": 0.07247396558523178,
+      "val_MAE_cm": 21.218822479248047
+    },
+    {
+      "epoch": 11,
+      "next_learning_rate": 5e-05,
+      "train_MSE_m2": 0.07560975663363934,
+      "train_MAE_cm": 21.686951637268066,
+      "val_MSE_m2": 0.07259470969438553,
+      "val_MAE_cm": 21.23820972442627
+    },
+    {
+      "epoch": 12,
+      "next_learning_rate": 5e-05,
+      "train_MSE_m2": 0.07561004161834717,
+      "train_MAE_cm": 21.690485954284668,
+      "val_MSE_m2": 0.07276279479265213,
+      "val_MAE_cm": 21.26516056060791
+    },
+    {
+      "epoch": 13,
+      "next_learning_rate": 2.5e-05,
+      "train_MSE_m2": 0.07561114616692066,
+      "train_MAE_cm": 21.691139698028564,
+      "val_MSE_m2": 0.07279244437813759,
+      "val_MAE_cm": 21.270005226135254
+    },
+    {
+      "epoch": 14,
+      "next_learning_rate": 2.5e-05,
+      "train_MSE_m2": 0.07561083137989044,
+      "train_MAE_cm": 21.6903018951416,
+      "val_MSE_m2": 0.07277142256498337,
+      "val_MAE_cm": 21.2666654586792
+    },
+    {
+      "epoch": 15,
+      "next_learning_rate": 2.5e-05,
+      "train_MSE_m2": 0.0756109245121479,
+      "train_MAE_cm": 21.691199779510498,
+      "val_MSE_m2": 0.07280820794403553,
+      "val_MAE_cm": 21.272563934326172
+    },
+    {
+      "epoch": 16,
+      "next_learning_rate": 2.5e-05,
+      "train_MSE_m2": 0.07561021856963634,
+      "train_MAE_cm": 21.691359519958496,
+      "val_MSE_m2": 0.07282543927431107,
+      "val_MAE_cm": 21.275327682495117
+    },
+    {
+      "epoch": 17,
+      "next_learning_rate": 2.5e-05,
+      "train_MSE_m2": 0.07561014965176582,
+      "train_MAE_cm": 21.69203233718872,
+      "val_MSE_m2": 0.07284989021718502,
+      "val_MAE_cm": 21.279285430908203
+    },
+    {
+      "epoch": 18,
+      "next_learning_rate": 2.5e-05,
+      "train_MSE_m2": 0.0756103415042162,
+      "train_MAE_cm": 21.69368839263916,
+      "val_MSE_m2": 0.07291020825505257,
+      "val_MAE_cm": 21.288858890533447
+    },
+    {
+      "epoch": 19,
+      "next_learning_rate": 1.25e-05,
+      "train_MSE_m2": 0.0756099596619606,
+      "train_MAE_cm": 21.693645477294922,
+      "val_MSE_m2": 0.07290615513920784,
+      "val_MAE_cm": 21.28822660446167
+    },
+    {
+      "epoch": 20,
+      "next_learning_rate": 1.25e-05,
+      "train_MSE_m2": 0.07561021111905575,
+      "train_MAE_cm": 21.69360589981079,
+      "val_MSE_m2": 0.07290635444223881,
+      "val_MAE_cm": 21.288283348083496
+    }
+  ],
+  "normalization": {
+    "mean": 15.74402904510498,
+    "std": 0.39830997586250305,
+    "rain_mean": 0.37966424226760864,
+    "rain_std": 0.744624137878418
+  },
+  "train_seconds": 20.903424739837646,
+  "parameters": 19180,
+  "trainable_parameters": 12585,
+  "base_best_epoch": 20,
+  "training_eval_note": "fixed evenly spaced subset, same four outage settings as validation",
+  "fold": 1,
+  "base_sha256": "5c46c1b6eff0695bb508477c4094e5eb8ce8139a2dd2b23b7b2bf669056e2d68",
+  "source_hashes": {
+    "models_staged.py": "7467153e8706f2aa3a5a3bf06ffcdfbd93ba275b90d98d415a9763b15247b685",
+    "models_no_rain.py": "a9284123f0a8efe808271ca08c5748bc244ac9bbcc6057b2fd40e644ef200958",
+    "training_no_rain.py": "322a84b9454e9418f322e39a078e610a3e531de20bdd9196f218a501e46cbcac",
+    "staged_no_rain_plan.json": "e83ede1943a7db0e502037ed1ebdd54c7d62cbe3424a4a07a764845d1b6588df"
+  }
+}

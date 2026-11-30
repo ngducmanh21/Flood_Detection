@@ -1,0 +1,5 @@
+{
+  "reason": "Isolated full-training timing on the actual cropped model: 3 epochs CPU1.99s vsCUDA8.71s. Selected for throughput, not scores; old preliminary fits archived and all folds rerun consistently.",
+  "old_fits_preserved_in": "experiments_v2/results/runtime_gpu_archive",
+  "test_still_unscored": true
+}

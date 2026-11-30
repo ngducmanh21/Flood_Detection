@@ -1,0 +1,31 @@
+{
+  "period": "2023\u20132024 development only",
+  "source_metadata": {
+    "manual_2023": {
+      "LocationIdentifier": "VN_440201_[Kontum]",
+      "Parameter": "Water Level",
+      "Label": "Manual"
+    },
+    "manual_2024": {
+      "LocationIdentifier": "VN_440201_[Kontum]",
+      "Parameter": "Water Level",
+      "Label": "Manual"
+    },
+    "telemetry_2023": {
+      "LocationIdentifier": "VN_440201_[Kontum]",
+      "Parameter": "Water Level",
+      "Label": "Telemetry"
+    },
+    "telemetry_2024": {
+      "LocationIdentifier": "VN_440201_[Kontum]",
+      "Parameter": "Water Level",
+      "Label": "Telemetry"
+    }
+  },
+  "matched_positive_observations": 3539,
+  "correlation": 0.968064153593381,
+  "mean_manual_minus_telemetry_m": 0.06638952267498252,
+  "median_absolute_difference_m": 0.07400000000000162,
+  "p95_absolute_difference_m": 0.19510000000000013,
+  "interpretation": "Same station and parameter labels; sources have nonzero offsets and are not interchangeable. The revised experiment uses manual observations consistently across all partitions. Source agreement does not establish absolute datum accuracy."
+}

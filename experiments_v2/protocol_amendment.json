@@ -1,0 +1,21 @@
+{
+ "reason": "Telemetry timestamp audit found only 66 readings in July-September 2025; manual source has regular 6-hour observations. Amendment based on coverage, before inspecting new test values or scores.",
+ "primary_gauge": "MRC Water Level.Manual, uniqueId 0b08d3d945e74aadae5a21c9b91ba4f9, same source across all partitions",
+ "development_start_utc": "2023-01-01T00:00:00Z",
+ "development_end_exclusive_utc": "2024-10-01T00:00:00Z",
+ "validation_start_utc": "2024-10-01T00:00:00Z",
+ "validation_end_exclusive_utc": "2025-01-01T00:00:00Z",
+ "test_start_utc": "2025-07-01T00:00:00Z",
+ "test_end_exclusive_utc": "2025-09-30T00:00:00Z",
+ "gauge_cadence_hours": 6,
+ "history_steps": 28,
+ "gauge_history_hours_between_first_and_last": 162,
+ "rain_history_total_hours": 168,
+ "rain_lag_hours": 4,
+ "rain_processing": "For each six-hour accumulation, mean of 12 consecutive half-hour IMERG rates multiplied by 6. Server mosaic checked against raw images, max difference 0.00000763 mm.",
+ "targets": "Observed manual readings at exactly +6,+12,+24 hours; never interpolated. Require all future targets before the partition end.",
+ "missing_gauge_inputs": "Causal forward fill only, maximum 24 hours; masks and ages supplied. Missing targets excluded.",
+ "data_quality": "Exclude provider-flagged sensor-test/spike periods where applicable and nonpositive anomalous values; record all exclusions. No performance-based exclusions.",
+ "data_partition_rule": "All development and validation target timestamps disjoint from later partitions. Test evaluation only after configuration selection is sealed.",
+ "output_scope": "Station water-level regression, with a separate illustrative alarm interface; not official flood-warning classification"
+}

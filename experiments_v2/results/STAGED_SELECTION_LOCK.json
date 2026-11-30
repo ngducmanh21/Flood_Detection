@@ -1,0 +1,12 @@
+{
+  "selected_before_test": true,
+  "learning_rate": 0.001,
+  "mean_fold_validation_MSE_m2": 0.05408627586439252,
+  "source_hashes": {
+    "models_staged.py": "7467153e8706f2aa3a5a3bf06ffcdfbd93ba275b90d98d415a9763b15247b685",
+    "training_staged.py": "23a025254614674ef754e35aa22414ce49d48eb6d8a8fcfd686e3da2b1930845",
+    "staged_plan.json": "541d4b38505624ec4c42645a5246497cdc2c44e77eb794f2d8891235d4a8f572"
+  },
+  "original_selection_sha256": "90c4741c041d8a1ca5ae1030ac48872027d244bf6d88346711ccb9d3e89aebe5",
+  "note": "Additional validation-driven candidate; original joint-attention results retained."
+}

@@ -1,0 +1,19 @@
+{
+  "paragraphs_rewritten": 55,
+  "protected_blocks": {
+    "table": "unchanged",
+    "figure": "unchanged",
+    "equation": "unchanged",
+    "align": "unchanged",
+    "thebibliography": "unchanged",
+    "titlepage": "unchanged"
+  },
+  "citation_keys_and_counts": "unchanged",
+  "numeric_token_differences_for_review": [],
+  "old_prose_words": 3415,
+  "new_prose_words": 3566,
+  "tool": "Proselint 0.16.0",
+  "processing": "Local only; no manuscript uploaded to a third-party humanizer",
+  "lint_diagnostics_after_review": 0,
+  "ai_detector_test": "Not performed; no target detector score promised"
+}

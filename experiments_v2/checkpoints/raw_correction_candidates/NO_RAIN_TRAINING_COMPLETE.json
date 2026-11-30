@@ -1,0 +1,8 @@
+{
+  "lock_sha256": "c4ed15e006711e0fd6725fcfe74068eb705c8abf328d37ab8f219b764e596d28",
+  "checkpoint_hashes": {
+    "staged_no_rain_42.pt": "67a2ae762ec640dc1829e8e64ed728e1e92c21f80b0c391428fd3ce02849da72",
+    "staged_no_rain_43.pt": "a4033238c22c34a97176edb8261ac8ae1ab1fc0f4d5bad9a00c8167b5b4efe4c",
+    "staged_no_rain_44.pt": "4d8599f5471966c1515a7df020cbc14b3bf7582ff6fdfcbbbbab3e0c2d636eb8"
+  }
+}

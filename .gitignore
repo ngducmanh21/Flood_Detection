@@ -4,3 +4,8 @@ __pycache__/
 .env.*
 .DS_Store
 node_modules/
+
+.venv/
+experiments_v2/raw/hydrobasins/
+experiments_v2/raw/rain_6h/
+experiments_v2/raw/rain_catalog/

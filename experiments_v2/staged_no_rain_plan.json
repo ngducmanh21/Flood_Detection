@@ -1,0 +1,8 @@
+{
+  "registered_at_utc": "2026-11-28T20:27:52.936993+00:00",
+  "name": "staged_no_rain",
+  "reason": "Control for extra optimization and the frozen gauge base, rather than attributing all staged-training benefit to images.",
+  "input": "Replace normalized dynamic rainfall channel by zero; retain static catchment mask. Identical architecture and optimization.",
+  "selection": "Same three learning rates, two chronological validation folds and three final seeds.",
+  "test_seen": false
+}

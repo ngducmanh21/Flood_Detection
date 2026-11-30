@@ -1,0 +1,7 @@
+{
+  "registered_before_test_scoring": true,
+  "rule": "For each staged final seed, require a trained correction checkpoint (epoch > 0) and a lower validation MSE than the exact pretrained gauge forecast. Otherwise disable the correction. No test scores are consulted.",
+  "reason": "A small random nonzero correction at epoch zero is not preferable to the learned gauge base when validation shows no benefit. Avoid deploying a random correction merely to retain the image branch.",
+  "transparency": "Preserve raw correction checkpoints and logs; record the comparison, fallback choice and final checkpoint hashes. Report a disabled correction as no demonstrated image contribution. Do not pretend the image branch was successfully trained.",
+  "changes": "Validation selection only. No new fitting, no changes to base weights, no test access."
+}

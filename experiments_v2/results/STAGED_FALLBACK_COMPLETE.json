@@ -1,0 +1,54 @@
+{
+  "plan_sha256": "d981acc77743cdae0c2eafbc146643727d9ee8b4dcfec8eb3a046f7db1a90238",
+  "source_sha256": "7c42c8f1e2d82ea5f69ecd89f8146cd0a65a425dce7f9a1cb085b5e309105100",
+  "decisions": [
+    {
+      "model": "staged_attention",
+      "seed": 42,
+      "raw_correction_best_epoch": 0,
+      "correction_candidate_validation_MSE_m2": 0.04097745567560196,
+      "base_validation_MSE_m2": 0.040918175131082535,
+      "use_exact_gauge_fallback": true
+    },
+    {
+      "model": "staged_attention",
+      "seed": 43,
+      "raw_correction_best_epoch": 0,
+      "correction_candidate_validation_MSE_m2": 0.04024480562657118,
+      "base_validation_MSE_m2": 0.04026520345360041,
+      "use_exact_gauge_fallback": true
+    },
+    {
+      "model": "staged_attention",
+      "seed": 44,
+      "raw_correction_best_epoch": 0,
+      "correction_candidate_validation_MSE_m2": 0.041507541202008724,
+      "base_validation_MSE_m2": 0.04149268660694361,
+      "use_exact_gauge_fallback": true
+    },
+    {
+      "model": "staged_no_rain",
+      "seed": 42,
+      "raw_correction_best_epoch": 0,
+      "correction_candidate_validation_MSE_m2": 0.04097734671086073,
+      "base_validation_MSE_m2": 0.040918175131082535,
+      "use_exact_gauge_fallback": true
+    },
+    {
+      "model": "staged_no_rain",
+      "seed": 43,
+      "raw_correction_best_epoch": 0,
+      "correction_candidate_validation_MSE_m2": 0.04024482239037752,
+      "base_validation_MSE_m2": 0.04026520345360041,
+      "use_exact_gauge_fallback": true
+    },
+    {
+      "model": "staged_no_rain",
+      "seed": 44,
+      "raw_correction_best_epoch": 0,
+      "correction_candidate_validation_MSE_m2": 0.04150760732591152,
+      "base_validation_MSE_m2": 0.04149268660694361,
+      "use_exact_gauge_fallback": true
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "status": "pass",
+  "test_scores_inspected": false,
+  "checks": [
+    {
+      "model": "staged_attention",
+      "seed": 42,
+      "base_epoch": 13,
+      "correction_epoch": 0,
+      "correction_disabled": true,
+      "max_normalized_difference_from_base": 0.0
+    },
+    {
+      "model": "staged_attention",
+      "seed": 43,
+      "base_epoch": 32,
+      "correction_epoch": 0,
+      "correction_disabled": true,
+      "max_normalized_difference_from_base": 0.0
+    },
+    {
+      "model": "staged_attention",
+      "seed": 44,
+      "base_epoch": 4,
+      "correction_epoch": 0,
+      "correction_disabled": true,
+      "max_normalized_difference_from_base": 0.0
+    },
+    {
+      "model": "staged_no_rain",
+      "seed": 42,
+      "base_epoch": 13,
+      "correction_epoch": 0,
+      "correction_disabled": true,
+      "max_normalized_difference_from_base": 0.0
+    },
+    {
+      "model": "staged_no_rain",
+      "seed": 43,
+      "base_epoch": 32,
+      "correction_epoch": 0,
+      "correction_disabled": true,
+      "max_normalized_difference_from_base": 0.0
+    },
+    {
+      "model": "staged_no_rain",
+      "seed": 44,
+      "base_epoch": 4,
+      "correction_epoch": 0,
+      "correction_disabled": true,
+      "max_normalized_difference_from_base": 0.0
+    }
+  ],
+  "interpretation": "A disabled correction is a gauge-only fallback, not evidence for image or attention value."
+}

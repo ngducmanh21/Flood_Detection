@@ -1,0 +1,30 @@
+{
+  "source": "Manual water level, same series for all periods",
+  "history_steps": 28,
+  "step_hours": 6,
+  "horizons_hours": [
+    6,
+    12,
+    24
+  ],
+  "partitions": {
+    "train": {
+      "n": 2516,
+      "first_issue": "2023-01-08 06:00:00+00:00",
+      "last_issue": "2024-09-29 18:00:00+00:00"
+    },
+    "validation": {
+      "n": 324,
+      "first_issue": "2024-10-01 00:00:00+00:00",
+      "last_issue": "2024-12-30 18:00:00+00:00"
+    },
+    "locked_test": {
+      "n": 360,
+      "first_issue": "2025-07-01 00:00:00+00:00",
+      "last_issue": "2025-09-28 18:00:00+00:00"
+    }
+  },
+  "no_target_timestamp_overlap": true,
+  "labels_are_observed_not_interpolated": true,
+  "test_values_or_metrics_inspected": false
+}

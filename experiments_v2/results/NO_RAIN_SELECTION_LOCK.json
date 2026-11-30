@@ -1,0 +1,13 @@
+{
+  "selected_before_test": true,
+  "learning_rate": 0.0001,
+  "mean_fold_validation_MSE_m2": 0.05610597366467118,
+  "source_hashes": {
+    "models_staged.py": "7467153e8706f2aa3a5a3bf06ffcdfbd93ba275b90d98d415a9763b15247b685",
+    "models_no_rain.py": "a9284123f0a8efe808271ca08c5748bc244ac9bbcc6057b2fd40e644ef200958",
+    "training_no_rain.py": "322a84b9454e9418f322e39a078e610a3e531de20bdd9196f218a501e46cbcac",
+    "staged_no_rain_plan.json": "e83ede1943a7db0e502037ed1ebdd54c7d62cbe3424a4a07a764845d1b6588df"
+  },
+  "original_selection_sha256": "90c4741c041d8a1ca5ae1030ac48872027d244bf6d88346711ccb9d3e89aebe5",
+  "note": "Additional validation-driven candidate; original joint-attention results retained."
+}

@@ -1,0 +1,8 @@
+{
+  "lock_sha256": "bbbe26a59c1a67e5402e6b9b0dc67f4b5a06f984d9ab5ddc93170459550a3fe8",
+  "checkpoint_hashes": {
+    "staged_attention_42.pt": "edea7bb625d30c6f249137ee835f342fb14811b0733739eb4b8a8405a4f4c750",
+    "staged_attention_43.pt": "b79128d48a8fa0a7fcdb43957e570eb390b905fc34d661b3e0834ac6f5bc90e5",
+    "staged_attention_44.pt": "b7d34ed0ba767fb18b8501181aab0e048d35dafb38bf57ae5b716052413e6652"
+  }
+}

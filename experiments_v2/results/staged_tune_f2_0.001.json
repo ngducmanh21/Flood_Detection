@@ -1,0 +1,211 @@
+{
+  "kind": "staged_attention",
+  "seed": 42,
+  "device": "cpu",
+  "lr": 0.001,
+  "best_epoch": 0,
+  "epochs_ran": 20,
+  "validation_selection_MSE_m2": 0.04097745567560196,
+  "validation_clean": {
+    "MAE_cm": [
+      14.242081642150879,
+      15.466633796691895,
+      16.53751564025879
+    ],
+    "RMSE_cm": [
+      17.840059280395508,
+      19.625019073486328,
+      20.832897186279297
+    ],
+    "NSE": [
+      0.2394382357597351,
+      0.07606297731399536,
+      -0.05434525012969971
+    ]
+  },
+  "history": [
+    {
+      "epoch": 0,
+      "val_MSE_m2": 0.04097745567560196,
+      "val_MAE_cm": 16.032487154006958
+    },
+    {
+      "epoch": 1,
+      "next_learning_rate": 0.001,
+      "train_MSE_m2": 0.05740431882441044,
+      "train_MAE_cm": 17.92808961868286,
+      "val_MSE_m2": 0.04200017638504505,
+      "val_MAE_cm": 16.237751483917236
+    },
+    {
+      "epoch": 2,
+      "next_learning_rate": 0.001,
+      "train_MSE_m2": 0.05737036932259798,
+      "train_MAE_cm": 17.970319747924805,
+      "val_MSE_m2": 0.041349961422383785,
+      "val_MAE_cm": 16.11028027534485
+    },
+    {
+      "epoch": 3,
+      "next_learning_rate": 0.001,
+      "train_MSE_m2": 0.05735211540013552,
+      "train_MAE_cm": 17.943609714508057,
+      "val_MSE_m2": 0.041777138598263264,
+      "val_MAE_cm": 16.194840669631958
+    },
+    {
+      "epoch": 4,
+      "next_learning_rate": 0.001,
+      "train_MSE_m2": 0.057146891951560974,
+      "train_MAE_cm": 17.93031930923462,
+      "val_MSE_m2": 0.042619419284164906,
+      "val_MAE_cm": 16.368280172348022
+    },
+    {
+      "epoch": 5,
+      "next_learning_rate": 0.001,
+      "train_MSE_m2": 0.05700381472706795,
+      "train_MAE_cm": 17.926694869995117,
+      "val_MSE_m2": 0.04234528914093971,
+      "val_MAE_cm": 16.31274151802063
+    },
+    {
+      "epoch": 6,
+      "next_learning_rate": 0.001,
+      "train_MSE_m2": 0.056910366751253605,
+      "train_MAE_cm": 17.900574684143066,
+      "val_MSE_m2": 0.04248200263828039,
+      "val_MAE_cm": 16.328132152557373
+    },
+    {
+      "epoch": 7,
+      "next_learning_rate": 0.001,
+      "train_MSE_m2": 0.0563783124089241,
+      "train_MAE_cm": 17.871410846710205,
+      "val_MSE_m2": 0.04581290762871504,
+      "val_MAE_cm": 16.945877075195312
+    },
+    {
+      "epoch": 8,
+      "next_learning_rate": 0.0005,
+      "train_MSE_m2": 0.056058600544929504,
+      "train_MAE_cm": 17.902368545532227,
+      "val_MSE_m2": 0.04695271048694849,
+      "val_MAE_cm": 16.989497184753418
+    },
+    {
+      "epoch": 9,
+      "next_learning_rate": 0.0005,
+      "train_MSE_m2": 0.055462198331952095,
+      "train_MAE_cm": 17.67740535736084,
+      "val_MSE_m2": 0.05325666815042496,
+      "val_MAE_cm": 17.88437509536743
+    },
+    {
+      "epoch": 10,
+      "next_learning_rate": 0.0005,
+      "train_MSE_m2": 0.055410864762961864,
+      "train_MAE_cm": 17.69144058227539,
+      "val_MSE_m2": 0.05141964554786682,
+      "val_MAE_cm": 17.571850776672363
+    },
+    {
+      "epoch": 11,
+      "next_learning_rate": 0.0005,
+      "train_MSE_m2": 0.05546217039227486,
+      "train_MAE_cm": 17.633153438568115,
+      "val_MSE_m2": 0.04920231644064188,
+      "val_MAE_cm": 17.224417686462402
+    },
+    {
+      "epoch": 12,
+      "next_learning_rate": 0.0005,
+      "train_MSE_m2": 0.05504531506448984,
+      "train_MAE_cm": 17.606460571289062,
+      "val_MSE_m2": 0.055078369565308094,
+      "val_MAE_cm": 18.03413963317871
+    },
+    {
+      "epoch": 13,
+      "next_learning_rate": 0.0005,
+      "train_MSE_m2": 0.05522726196795702,
+      "train_MAE_cm": 17.712275981903076,
+      "val_MSE_m2": 0.05329340882599354,
+      "val_MAE_cm": 17.786741733551025
+    },
+    {
+      "epoch": 14,
+      "next_learning_rate": 0.00025,
+      "train_MSE_m2": 0.05527894850820303,
+      "train_MAE_cm": 17.695895195007324,
+      "val_MSE_m2": 0.046649591997265816,
+      "val_MAE_cm": 16.813915252685547
+    },
+    {
+      "epoch": 15,
+      "next_learning_rate": 0.00025,
+      "train_MSE_m2": 0.05477474723011255,
+      "train_MAE_cm": 17.575441360473633,
+      "val_MSE_m2": 0.05277158319950104,
+      "val_MAE_cm": 17.69412851333618
+    },
+    {
+      "epoch": 16,
+      "next_learning_rate": 0.00025,
+      "train_MSE_m2": 0.0547558655962348,
+      "train_MAE_cm": 17.593616008758545,
+      "val_MSE_m2": 0.054593464359641075,
+      "val_MAE_cm": 17.916472911834717
+    },
+    {
+      "epoch": 17,
+      "next_learning_rate": 0.00025,
+      "train_MSE_m2": 0.05460023134946823,
+      "train_MAE_cm": 17.501792907714844,
+      "val_MSE_m2": 0.05456890072673559,
+      "val_MAE_cm": 17.9259991645813
+    },
+    {
+      "epoch": 18,
+      "next_learning_rate": 0.00025,
+      "train_MSE_m2": 0.05473256576806307,
+      "train_MAE_cm": 17.59111213684082,
+      "val_MSE_m2": 0.058406781405210495,
+      "val_MAE_cm": 18.449321269989014
+    },
+    {
+      "epoch": 19,
+      "next_learning_rate": 0.00025,
+      "train_MSE_m2": 0.054589761421084404,
+      "train_MAE_cm": 17.568387031555176,
+      "val_MSE_m2": 0.056191254407167435,
+      "val_MAE_cm": 18.13482093811035
+    },
+    {
+      "epoch": 20,
+      "next_learning_rate": 0.000125,
+      "train_MSE_m2": 0.05450301989912987,
+      "train_MAE_cm": 17.53974199295044,
+      "val_MSE_m2": 0.055047594010829926,
+      "val_MAE_cm": 17.969701290130615
+    }
+  ],
+  "normalization": {
+    "mean": 15.85232925415039,
+    "std": 0.36659353971481323,
+    "rain_mean": 0.36429035663604736,
+    "rain_std": 0.7379764318466187
+  },
+  "train_seconds": 38.634413719177246,
+  "parameters": 19180,
+  "trainable_parameters": 12585,
+  "base_best_epoch": 13,
+  "training_eval_note": "fixed evenly spaced subset, same four outage settings as validation",
+  "fold": 2,
+  "base_sha256": "6f17ffc0366fc165ee3cea241861ffc7401ae783436b2e29999ff70cf5ef9247",
+  "source_hashes": {
+    "models_staged.py": "7467153e8706f2aa3a5a3bf06ffcdfbd93ba275b90d98d415a9763b15247b685",
+    "training_staged.py": "23a025254614674ef754e35aa22414ce49d48eb6d8a8fcfd686e3da2b1930845",
+    "staged_plan.json": "541d4b38505624ec4c42645a5246497cdc2c44e77eb794f2d8891235d4a8f572"
+  }
+}
